@@ -100,32 +100,32 @@ class _UMKMRegistrationWidgetState extends State<UMKMRegistrationWidget> {
       final longitude = double.parse(_longitudeController.text.trim());
 
       await context.read<AppProvider>().registerUMKM(
-            name: _nameController.text.trim(),
-            category: _categoryController.text.trim(),
-            address: _addressController.text.trim(),
-            location: _locationController.text.trim(),
-            description: _descriptionController.text.trim(),
-            hours: _hoursController.text.trim(),
+        name: _nameController.text.trim(),
+        category: _categoryController.text.trim(),
+        address: _addressController.text.trim(),
+        location: _locationController.text.trim(),
+        description: _descriptionController.text.trim(),
+        hours: _hoursController.text.trim(),
         priceRange: '',
-            imageUrl: _pickedImage == null
-                ? _imageUrlController.text.trim()
-                : '',
-            localImagePath: _pickedImage?.path ?? '',
-            imageFileName: _pickedImage == null
-                ? path.basename(Uri.tryParse(_imageUrlController.text.trim())?.path ?? 'remote_image')
-                : path.basename(_pickedImage!.path),
-            imageSource: _pickedImage == null ? 'remote' : 'local',
-            latitude: latitude,
-            longitude: longitude,
-            ownerName: _ownerNameController.text.trim(),
-            ownerPhone: _ownerPhoneController.text.trim(),
-            products: _splitLines(_productsController.text),
-            tags: _splitLines(_categoryController.text),
-            gallery: [
-              if (_pickedImage != null) _pickedImage!.path,
-              ..._splitLines(_galleryController.text),
-            ],
-          );
+        imageUrl: _pickedImage == null ? _imageUrlController.text.trim() : '',
+        localImagePath: _pickedImage?.path ?? '',
+        imageFileName: _pickedImage == null
+            ? path.basename(
+                Uri.tryParse(_imageUrlController.text.trim())?.path ??
+                    'remote_image')
+            : path.basename(_pickedImage!.path),
+        imageSource: _pickedImage == null ? 'remote' : 'local',
+        latitude: latitude,
+        longitude: longitude,
+        ownerName: _ownerNameController.text.trim(),
+        ownerPhone: _ownerPhoneController.text.trim(),
+        products: _splitLines(_productsController.text),
+        tags: _splitLines(_categoryController.text),
+        gallery: [
+          if (_pickedImage != null) _pickedImage!.path,
+          ..._splitLines(_galleryController.text),
+        ],
+      );
 
       if (!mounted) {
         return;
@@ -272,7 +272,8 @@ class _UMKMRegistrationWidgetState extends State<UMKMRegistrationWidget> {
                     child: TextFormField(
                       controller: _latitudeController,
                       validator: _validDouble,
-                      decoration: const InputDecoration(border: OutlineInputBorder()),
+                      decoration:
+                          const InputDecoration(border: OutlineInputBorder()),
                     ),
                   ),
                 ),
@@ -283,7 +284,8 @@ class _UMKMRegistrationWidgetState extends State<UMKMRegistrationWidget> {
                     child: TextFormField(
                       controller: _longitudeController,
                       validator: _validDouble,
-                      decoration: const InputDecoration(border: OutlineInputBorder()),
+                      decoration:
+                          const InputDecoration(border: OutlineInputBorder()),
                     ),
                   ),
                 ),

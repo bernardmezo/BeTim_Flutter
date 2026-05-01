@@ -135,8 +135,9 @@ class _StoreCardWidgetState extends State<StoreCardWidget> {
                                       shape: BoxShape.rectangle,
                                     ),
                                     child: Padding(
-                                      padding: const EdgeInsetsDirectional.fromSTEB(
-                                          8, 4, 8, 4),
+                                      padding:
+                                          const EdgeInsetsDirectional.fromSTEB(
+                                              8, 4, 8, 4),
                                       child: Container(
                                         child: Row(
                                           mainAxisSize: MainAxisSize.min,
@@ -203,8 +204,9 @@ class _StoreCardWidgetState extends State<StoreCardWidget> {
                                     shape: BoxShape.rectangle,
                                   ),
                                   child: Padding(
-                                    padding: const EdgeInsetsDirectional.fromSTEB(
-                                        8, 4, 8, 4),
+                                    padding:
+                                        const EdgeInsetsDirectional.fromSTEB(
+                                            8, 4, 8, 4),
                                     child: Container(
                                       child: Row(
                                         mainAxisSize: MainAxisSize.min,
@@ -281,8 +283,9 @@ class _StoreCardWidgetState extends State<StoreCardWidget> {
                                     shape: BoxShape.rectangle,
                                   ),
                                   child: Padding(
-                                    padding: const EdgeInsetsDirectional.fromSTEB(
-                                        8, 4, 8, 4),
+                                    padding:
+                                        const EdgeInsetsDirectional.fromSTEB(
+                                            8, 4, 8, 4),
                                     child: Container(
                                       child: Text(
                                         valueOrDefault<String>(

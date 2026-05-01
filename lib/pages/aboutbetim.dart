@@ -78,7 +78,8 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         Padding(
-                          padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 0),
+                          padding: const EdgeInsetsDirectional.fromSTEB(
+                              24, 0, 24, 0),
                           child: Container(
                             child: Container(
                               height: 79,
@@ -107,14 +108,17 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                                                   .secondary
                                             ],
                                             stops: const [0, 1],
-                                            begin: const AlignmentDirectional(1, 1),
-                                            end: const AlignmentDirectional(-1, -1),
+                                            begin: const AlignmentDirectional(
+                                                1, 1),
+                                            end: const AlignmentDirectional(
+                                                -1, -1),
                                           ),
                                           borderRadius:
                                               BorderRadius.circular(8),
                                           shape: BoxShape.rectangle,
                                         ),
-                                        alignment: const AlignmentDirectional(0, 0),
+                                        alignment:
+                                            const AlignmentDirectional(0, 0),
                                         child: Icon(
                                           Icons.help,
                                           color: FlutterFlowTheme.of(context)
@@ -134,7 +138,9 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                                                         .titleLarge
                                                         .fontStyle,
                                               ),
-                                              color: FlutterFlowTheme.of(context).primaryText,
+                                              color:
+                                                  FlutterFlowTheme.of(context)
+                                                      .primaryText,
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w800,
                                               fontStyle:
@@ -227,7 +233,9 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                           'edgeFadeMode': 0,
                           'sharpness': 2.2
                         }, colors: {
-                          'color0': FlutterFlowTheme.of(context).primary.withValues(alpha: 0.2),
+                          'color0': FlutterFlowTheme.of(context)
+                              .primary
+                              .withValues(alpha: 0.2),
                           'color1':
                               FlutterFlowTheme.of(context).secondaryBackground,
                           'color2': Color(0x33FACC15),
@@ -249,7 +257,8 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                     },
                   ),
                   Padding(
-                    padding: const EdgeInsetsDirectional.fromSTEB(24, 40, 24, 40),
+                    padding:
+                        const EdgeInsetsDirectional.fromSTEB(24, 40, 24, 40),
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       mainAxisAlignment: MainAxisAlignment.start,
@@ -257,17 +266,21 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                       children: [
                         Container(
                           decoration: BoxDecoration(
-                            color: FlutterFlowTheme.of(context).primary.withValues(alpha: 0.1),
+                            color: FlutterFlowTheme.of(context)
+                                .primary
+                                .withValues(alpha: 0.1),
                             borderRadius: BorderRadius.circular(9999),
                             shape: BoxShape.rectangle,
                             border: Border.all(
-                              color: FlutterFlowTheme.of(context).primary.withValues(alpha: 0.3),
+                              color: FlutterFlowTheme.of(context)
+                                  .primary
+                                  .withValues(alpha: 0.3),
                               width: 1,
                             ),
                           ),
                           child: Padding(
-                            padding:
-                                const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 8),
+                            padding: const EdgeInsetsDirectional.fromSTEB(
+                                16, 8, 16, 8),
                             child: Container(
                               child: Row(
                                 mainAxisSize: MainAxisSize.min,
@@ -501,7 +514,9 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                                 model: _model.statCardModel1,
                                 updateCallback: () => safeSetState(() {}),
                                 child: StatCardWidget(
-                                  bg_light: FlutterFlowTheme.of(context).primary.withValues(alpha: 0.1),
+                                  bg_light: FlutterFlowTheme.of(context)
+                                      .primary
+                                      .withValues(alpha: 0.1),
                                   color: FlutterFlowTheme.of(context).primary,
                                   icon: Icon(
                                     Icons.store,
@@ -602,8 +617,8 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                             shape: BoxShape.rectangle,
                           ),
                           child: Padding(
-                            padding:
-                                const EdgeInsetsDirectional.fromSTEB(12, 6, 12, 6),
+                            padding: const EdgeInsetsDirectional.fromSTEB(
+                                12, 6, 12, 6),
                             child: Container(
                               child: Text(
                                 'Visi & Nilai',
@@ -733,8 +748,8 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                               shape: BoxShape.rectangle,
                             ),
                             child: Padding(
-                              padding:
-                                  const EdgeInsetsDirectional.fromSTEB(12, 6, 12, 6),
+                              padding: const EdgeInsetsDirectional.fromSTEB(
+                                  12, 6, 12, 6),
                               child: Container(
                                 child: Text(
                                   'Tim Kami',
@@ -873,8 +888,10 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                                       FlutterFlowTheme.of(context).primary,
                                   'color1':
                                       FlutterFlowTheme.of(context).secondary,
-                                  'color2': FlutterFlowTheme.of(context).primaryText,
-                                  'color3': FlutterFlowTheme.of(context).primary,
+                                  'color2':
+                                      FlutterFlowTheme.of(context).primaryText,
+                                  'color3':
+                                      FlutterFlowTheme.of(context).primary,
                                   'color4': Colors.transparent,
                                   'color5': Colors.transparent,
                                   'color6': Colors.transparent,
@@ -888,8 +905,8 @@ class _AboutBeTimWidgetState extends State<AboutBeTimWidget> {
                             },
                           ),
                           Padding(
-                            padding:
-                                const EdgeInsetsDirectional.fromSTEB(24, 40, 24, 40),
+                            padding: const EdgeInsetsDirectional.fromSTEB(
+                                24, 40, 24, 40),
                             child: Column(
                               mainAxisSize: MainAxisSize.min,
                               mainAxisAlignment: MainAxisAlignment.start,

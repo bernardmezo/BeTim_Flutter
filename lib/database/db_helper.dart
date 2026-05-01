@@ -85,14 +85,16 @@ class DBHelper {
       await _addColumnIfMissing(db, 'umkm', 'products_json', 'TEXT');
       await _addColumnIfMissing(db, 'umkm', 'gallery_json', 'TEXT');
       await _addColumnIfMissing(db, 'umkm', 'created_at', 'TEXT');
-      await db.execute('UPDATE umkm SET location = address WHERE location IS NULL OR location = ""');
+      await db.execute(
+          'UPDATE umkm SET location = address WHERE location IS NULL OR location = ""');
     }
 
     if (oldVersion < 3) {
       await _addColumnIfMissing(db, 'umkm', 'local_image_path', 'TEXT');
       await _addColumnIfMissing(db, 'umkm', 'image_file_name', 'TEXT');
       await _addColumnIfMissing(db, 'umkm', 'image_source', 'TEXT');
-      await db.execute("UPDATE umkm SET image_source = 'remote' WHERE image_source IS NULL OR image_source = ''");
+      await db.execute(
+          "UPDATE umkm SET image_source = 'remote' WHERE image_source IS NULL OR image_source = ''");
     }
 
     if (oldVersion < 4) {
@@ -105,8 +107,10 @@ class DBHelper {
     if (oldVersion < 5) {
       await _addColumnIfMissing(db, 'umkm', 'price_range', 'TEXT');
       await _addColumnIfMissing(db, 'umkm', 'tags_json', 'TEXT');
-      await db.execute("UPDATE umkm SET price_range = '' WHERE price_range IS NULL");
-      await db.execute("UPDATE umkm SET tags_json = '[]' WHERE tags_json IS NULL OR tags_json = ''");
+      await db.execute(
+          "UPDATE umkm SET price_range = '' WHERE price_range IS NULL");
+      await db.execute(
+          "UPDATE umkm SET tags_json = '[]' WHERE tags_json IS NULL OR tags_json = ''");
       await db.execute('UPDATE umkm SET rating = COALESCE(rating, 0.0)');
     }
   }
@@ -131,7 +135,8 @@ class DBHelper {
         category: 'Makanan',
         address: 'Beji Timur, Kecamatan Beji, Kota Depok, Jawa Barat',
         location: 'Beji Timur, Depok',
-        description: 'Kedai UMKM yang menyediakan berbagai pilihan menu makanan berkualitas dan harga terjangkau.',
+        description:
+            'Kedai UMKM yang menyediakan berbagai pilihan menu makanan berkualitas dan harga terjangkau.',
         hours: '08:00 - 20:00',
         priceRange: '13K–15K',
         imageUrl: _placeholderImage('kedai-bang-udin'),
@@ -143,7 +148,10 @@ class DBHelper {
         ownerPhone: '085695066286',
         products: ['Paket 15K', 'Menu Rumahan', 'Minuman Segar'],
         tags: ['Halal', 'Murah', 'Makanan', 'Minuman'],
-        gallery: [_placeholderImage('kedai-bang-udin', index: 1), _placeholderImage('kedai-bang-udin', index: 2)],
+        gallery: [
+          _placeholderImage('kedai-bang-udin', index: 1),
+          _placeholderImage('kedai-bang-udin', index: 2)
+        ],
       ),
       _seedBusiness(
         name: 'Warteg Arfan',
@@ -169,7 +177,8 @@ class DBHelper {
         category: 'Jasa',
         address: 'Beji Timur, Kecamatan Beji, Kota Depok, Jawa Barat',
         location: 'Beji Timur, Depok',
-        description: 'UMKM jasa yang menyediakan layanan printing, fotocopy, ATK, dan kebutuhan dokumen.',
+        description:
+            'UMKM jasa yang menyediakan layanan printing, fotocopy, ATK, dan kebutuhan dokumen.',
         hours: '09:00 - 21:00',
         priceRange: '',
         imageUrl: _placeholderImage('fotocopy-sae'),
@@ -188,7 +197,8 @@ class DBHelper {
         category: 'Jasa',
         address: 'Jl. Ridwan Rais No.54, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Jasa steam motor dan helm dengan hasil bersih, wangi, dan cepat.',
+        description:
+            'Jasa steam motor dan helm dengan hasil bersih, wangi, dan cepat.',
         hours: '08:00 - 17:00',
         priceRange: 'Mulai dari 15K',
         imageUrl: _placeholderImage('satria-steam-motor-helmet'),
@@ -200,14 +210,18 @@ class DBHelper {
         ownerPhone: '087880125151',
         products: ['Steam Motor', 'Cuci Helm', 'Jasa Kebersihan'],
         tags: ['Steam Motor', 'Cuci Helm', 'Jasa Kebersihan'],
-        gallery: [_placeholderImage('satria-steam-motor-helmet', index: 1), _placeholderImage('satria-steam-motor-helmet', index: 2)],
+        gallery: [
+          _placeholderImage('satria-steam-motor-helmet', index: 1),
+          _placeholderImage('satria-steam-motor-helmet', index: 2)
+        ],
       ),
       _seedBusiness(
         name: 'Mostly Coffee',
         category: 'Minuman',
         address: 'Jl. Taufiqurrahman No.57A, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Kafe modern dan nyaman untuk WFC, menyediakan kopi dan makanan ringan.',
+        description:
+            'Kafe modern dan nyaman untuk WFC, menyediakan kopi dan makanan ringan.',
         hours: '10:00 - 22:00',
         priceRange: '25K–50K',
         imageUrl: _placeholderImage('mostly-coffee'),
@@ -219,14 +233,18 @@ class DBHelper {
         ownerPhone: '',
         products: ['Kopi', 'Kafe', 'WFC'],
         tags: ['Kopi', 'Kafe', 'WFC'],
-        gallery: [_placeholderImage('mostly-coffee', index: 1), _placeholderImage('mostly-coffee', index: 2)],
+        gallery: [
+          _placeholderImage('mostly-coffee', index: 1),
+          _placeholderImage('mostly-coffee', index: 2)
+        ],
       ),
       _seedBusiness(
         name: 'Palas Kopi',
         category: 'Minuman',
         address: 'Jl. Pala No.2, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Coffee shop modern dengan area outdoor asri dan minuman kopi susu khas.',
+        description:
+            'Coffee shop modern dengan area outdoor asri dan minuman kopi susu khas.',
         hours: '09:00 - 21:00',
         priceRange: '15K–26K',
         imageUrl: _placeholderImage('palas-kopi'),
@@ -238,7 +256,10 @@ class DBHelper {
         ownerPhone: '081342190403',
         products: ['Kopi Susu', 'Latte', 'Matcha'],
         tags: ['Coffee Shop', 'Kopi Susu', 'Tempat Nongkrong'],
-        gallery: [_placeholderImage('palas-kopi', index: 1), _placeholderImage('palas-kopi', index: 2)],
+        gallery: [
+          _placeholderImage('palas-kopi', index: 1),
+          _placeholderImage('palas-kopi', index: 2)
+        ],
       ),
       _seedBusiness(
         name: 'Labodine Olahan Singkong Beku',
@@ -283,7 +304,8 @@ class DBHelper {
         category: 'Makanan',
         address: 'Jl. Ridwan Rais, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Restoran mie & bakmi dengan variasi topping seperti ayam kecap, bakso, pangsit.',
+        description:
+            'Restoran mie & bakmi dengan variasi topping seperti ayam kecap, bakso, pangsit.',
         hours: '10:00 - 20:00',
         priceRange: '',
         imageUrl: _placeholderImage('bakmi-beji-88'),
@@ -295,14 +317,18 @@ class DBHelper {
         ownerPhone: '',
         products: ['Bakmi Ayam', 'Bakmi Bakso', 'Pangsit'],
         tags: ['Bakmi', 'Mie Ayam'],
-        gallery: [_placeholderImage('bakmi-beji-88', index: 1), _placeholderImage('bakmi-beji-88', index: 2)],
+        gallery: [
+          _placeholderImage('bakmi-beji-88', index: 1),
+          _placeholderImage('bakmi-beji-88', index: 2)
+        ],
       ),
       _seedBusiness(
         name: 'Tempe Mendoan dan Pecel Sayur',
         category: 'Makanan',
         address: 'Jl. Ridwan Rais Rt 01/02 Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Usaha kuliner tradisional yang menjual pecel sayur, gorengan, dan bubur tradisional.',
+        description:
+            'Usaha kuliner tradisional yang menjual pecel sayur, gorengan, dan bubur tradisional.',
         hours: '14:00 - 21:00',
         priceRange: '',
         imageUrl: _placeholderImage('tempe-mendoan-dan-pecel-sayur'),
@@ -321,7 +347,8 @@ class DBHelper {
         category: 'Jasa',
         address: 'Beji, Kota Depok, Jawa Barat',
         location: 'Beji, Depok',
-        description: 'Kost khusus putri di Beji dengan fasilitas lengkap seperti WiFi dan AC.',
+        description:
+            'Kost khusus putri di Beji dengan fasilitas lengkap seperti WiFi dan AC.',
         hours: '09:00 - 17:00',
         priceRange: '',
         imageUrl: _placeholderImage('kost-pondok-ismata-putri'),
@@ -359,7 +386,8 @@ class DBHelper {
         category: 'Makanan',
         address: 'Jl. H. M. Ridwan Rais, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Warung kaki lima legendaris yang menyajikan nasi uduk dan lauk ayam goreng/lele.',
+        description:
+            'Warung kaki lima legendaris yang menyajikan nasi uduk dan lauk ayam goreng/lele.',
         hours: '17:00 - 23:00',
         priceRange: '',
         imageUrl: _placeholderImage('warung-ibu-rum-nasi-uduk'),
@@ -371,14 +399,18 @@ class DBHelper {
         ownerPhone: '',
         products: ['Nasi Uduk', 'Ayam Goreng', 'Lele Goreng'],
         tags: ['Nasi Uduk', 'Ayam Goreng'],
-        gallery: [_placeholderImage('warung-ibu-rum-nasi-uduk', index: 1), _placeholderImage('warung-ibu-rum-nasi-uduk', index: 2)],
+        gallery: [
+          _placeholderImage('warung-ibu-rum-nasi-uduk', index: 1),
+          _placeholderImage('warung-ibu-rum-nasi-uduk', index: 2)
+        ],
       ),
       _seedBusiness(
         name: 'Toko Nopal',
         category: 'Jasa',
         address: 'Jl. Karya Pemuda, RT.03/RW.04, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'UMKM toko kelontong yang menjual kebutuhan pokok dan harian.',
+        description:
+            'UMKM toko kelontong yang menjual kebutuhan pokok dan harian.',
         hours: '07:00 - 21:00',
         priceRange: '',
         imageUrl: _placeholderImage('toko-nopal'),
@@ -397,7 +429,8 @@ class DBHelper {
         category: 'Makanan',
         address: 'Jl. Kedasian, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Warkop jajanan kekinian populer dengan menu seblak dan pancong lumer.',
+        description:
+            'Warkop jajanan kekinian populer dengan menu seblak dan pancong lumer.',
         hours: '14:00 - 22:00',
         priceRange: '',
         imageUrl: _placeholderImage('seblak-kabita-beji'),
@@ -416,7 +449,8 @@ class DBHelper {
         category: 'Minuman',
         address: 'Jl. Ridwan Rais, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Kedai minuman kaki lima yang menjual Es Kuwut segar khas Bali.',
+        description:
+            'Kedai minuman kaki lima yang menjual Es Kuwut segar khas Bali.',
         hours: '10:00 - 20:00',
         priceRange: '',
         imageUrl: _placeholderImage('es-kuwut-bang-jon'),
@@ -428,14 +462,18 @@ class DBHelper {
         ownerPhone: '',
         products: ['Es Kuwut', 'Minuman Segar'],
         tags: ['Es Kuwut', 'Minuman Segar'],
-        gallery: [_placeholderImage('es-kuwut-bang-jon', index: 1), _placeholderImage('es-kuwut-bang-jon', index: 2)],
+        gallery: [
+          _placeholderImage('es-kuwut-bang-jon', index: 1),
+          _placeholderImage('es-kuwut-bang-jon', index: 2)
+        ],
       ),
       _seedBusiness(
         name: 'Pondok Steak & Shake (Ridwan Rais)',
         category: 'Makanan',
         address: 'Jl. H. M. Ridwan Rais, Beji Timur, Depok',
         location: 'Beji Timur, Depok',
-        description: 'Usaha kuliner menyajikan hidangan steak, ayam katsu, dan milkshake terjangkau.',
+        description:
+            'Usaha kuliner menyajikan hidangan steak, ayam katsu, dan milkshake terjangkau.',
         hours: '11:00 - 22:00',
         priceRange: '25K–50K',
         imageUrl: _placeholderImage('pondok-steak-dan-shake'),
@@ -447,7 +485,10 @@ class DBHelper {
         ownerPhone: '',
         products: ['Chicken Steak', 'Beef Steak', 'Milkshake'],
         tags: ['Steak', 'Cepat Saji'],
-        gallery: [_placeholderImage('pondok-steak-dan-shake', index: 1), _placeholderImage('pondok-steak-dan-shake', index: 2)],
+        gallery: [
+          _placeholderImage('pondok-steak-dan-shake', index: 1),
+          _placeholderImage('pondok-steak-dan-shake', index: 2)
+        ],
       ),
     ];
 
@@ -485,7 +526,8 @@ class DBHelper {
       'price_range': priceRange,
       'image_url': imageUrl,
       'local_image_path': '',
-      'image_file_name': '${name.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]+'), '_')}.jpg',
+      'image_file_name':
+          '${name.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]+'), '_')}.jpg',
       'image_source': 'remote',
       'lat': lat,
       'lng': lng,
@@ -513,7 +555,8 @@ class DBHelper {
 
   Future<Map<String, dynamic>?> getUMKMById(int id) async {
     Database db = await database;
-    final rows = await db.query('umkm', where: 'id = ?', whereArgs: [id], limit: 1);
+    final rows =
+        await db.query('umkm', where: 'id = ?', whereArgs: [id], limit: 1);
     if (rows.isEmpty) {
       return null;
     }
@@ -528,7 +571,8 @@ class DBHelper {
   // Reviews
   Future<List<Map<String, dynamic>>> getReviews(int umkmId) async {
     Database db = await database;
-    return await db.query('reviews', where: 'umkm_id = ?', whereArgs: [umkmId], orderBy: 'id DESC');
+    return await db.query('reviews',
+        where: 'umkm_id = ?', whereArgs: [umkmId], orderBy: 'id DESC');
   }
 
   Future<int> insertReview(Map<String, dynamic> review) async {
@@ -576,7 +620,8 @@ class DBHelper {
 
   Future<bool> isBookmarked(int umkmId) async {
     Database db = await database;
-    var res = await db.query('bookmarks', where: 'umkm_id = ?', whereArgs: [umkmId]);
+    var res =
+        await db.query('bookmarks', where: 'umkm_id = ?', whereArgs: [umkmId]);
     return res.isNotEmpty;
   }
 

@@ -111,8 +111,9 @@ class _FavoriteCardWidgetState extends State<FavoriteCardWidget> {
                                     shape: BoxShape.rectangle,
                                   ),
                                   child: Padding(
-                                    padding: const EdgeInsetsDirectional.fromSTEB(
-                                        8, 4, 8, 4),
+                                    padding:
+                                        const EdgeInsetsDirectional.fromSTEB(
+                                            8, 4, 8, 4),
                                     child: Container(
                                       child: Row(
                                         mainAxisSize: MainAxisSize.min,
@@ -178,8 +179,8 @@ class _FavoriteCardWidgetState extends State<FavoriteCardWidget> {
                                 shape: BoxShape.rectangle,
                               ),
                               child: Padding(
-                                padding:
-                                    const EdgeInsetsDirectional.fromSTEB(8, 4, 8, 4),
+                                padding: const EdgeInsetsDirectional.fromSTEB(
+                                    8, 4, 8, 4),
                                 child: Container(
                                   child: Text(
                                     valueOrDefault<String>(

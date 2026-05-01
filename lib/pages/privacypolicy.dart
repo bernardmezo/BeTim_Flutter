@@ -100,7 +100,9 @@ class _PrivacyPolicyWidgetState extends State<PrivacyPolicyWidget> {
                             'edgeFade': 0.54,
                             'edgeFadeMode': 0
                           }, colors: {
-                            'color0': FlutterFlowTheme.of(context).primary.withValues(alpha: 0.2),
+                            'color0': FlutterFlowTheme.of(context)
+                                .primary
+                                .withValues(alpha: 0.2),
                             'color1':
                                 FlutterFlowTheme.of(context).primaryBackground,
                             'color2': Color(0x1AFACC15),

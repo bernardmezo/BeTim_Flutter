@@ -83,7 +83,8 @@ class _BusinessDetailWidgetState extends State<BusinessDetailWidget> {
                       max: 5,
                       divisions: 8,
                       label: _pendingRating.toStringAsFixed(1),
-                      onChanged: (value) => setState(() => _pendingRating = value),
+                      onChanged: (value) =>
+                          setState(() => _pendingRating = value),
                     ),
                   ),
                 ],
@@ -108,11 +109,11 @@ class _BusinessDetailWidgetState extends State<BusinessDetailWidget> {
                       return;
                     }
                     await context.read<AppProvider>().addReview(
-                      umkmId: umkmId,
-                      userName: name,
-                      rating: _pendingRating,
-                      comment: comment,
-                    );
+                          umkmId: umkmId,
+                          userName: name,
+                          rating: _pendingRating,
+                          comment: comment,
+                        );
                     if (!context.mounted) {
                       return;
                     }
@@ -188,7 +189,8 @@ class _BusinessDetailWidgetState extends State<BusinessDetailWidget> {
                 ),
               ),
               const SizedBox(height: 12),
-              Text(umkm.category, style: Theme.of(context).textTheme.labelLarge),
+              Text(umkm.category,
+                  style: Theme.of(context).textTheme.labelLarge),
               const SizedBox(height: 4),
               Row(
                 children: [
@@ -224,10 +226,15 @@ class _BusinessDetailWidgetState extends State<BusinessDetailWidget> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    _InfoRow(icon: Icons.location_on_outlined, text: umkm.address),
+                    _InfoRow(
+                        icon: Icons.location_on_outlined, text: umkm.address),
                     _InfoRow(icon: Icons.place_outlined, text: umkm.location),
-                    _InfoRow(icon: Icons.person_outline, text: 'Pemilik: ${umkm.ownerName}'),
-                    _InfoRow(icon: Icons.phone_outlined, text: 'Kontak: ${umkm.ownerPhone}'),
+                    _InfoRow(
+                        icon: Icons.person_outline,
+                        text: 'Pemilik: ${umkm.ownerName}'),
+                    _InfoRow(
+                        icon: Icons.phone_outlined,
+                        text: 'Kontak: ${umkm.ownerPhone}'),
                   ],
                 ),
               ),
@@ -253,7 +260,8 @@ class _BusinessDetailWidgetState extends State<BusinessDetailWidget> {
                     separatorBuilder: (_, __) => const SizedBox(width: 8),
                     itemBuilder: (context, index) {
                       final item = umkm.gallery[index];
-                      final isRemote = item.startsWith('http://') || item.startsWith('https://');
+                      final isRemote = item.startsWith('http://') ||
+                          item.startsWith('https://');
                       return ClipRRect(
                         borderRadius: BorderRadius.circular(10),
                         child: UmkmImage(

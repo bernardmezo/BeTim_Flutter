@@ -114,7 +114,8 @@ class _FeaturedCarouselMarqueeWidgetState
                                                 shape: BoxShape.rectangle,
                                               ),
                                               alignment:
-                                                  const AlignmentDirectional(0, 0),
+                                                  const AlignmentDirectional(
+                                                      0, 0),
                                               child: const Icon(
                                                 Icons.help,
                                                 size: 24,
@@ -135,7 +136,9 @@ class _FeaturedCarouselMarqueeWidgetState
                                                               .titleLarge
                                                               .fontStyle,
                                                     ),
-                                                    color: FlutterFlowTheme.of(context).primaryText,
+                                                    color: FlutterFlowTheme.of(
+                                                            context)
+                                                        .primaryText,
                                                     letterSpacing: 0.0,
                                                     fontWeight: FontWeight.w800,
                                                     fontStyle:
@@ -188,7 +191,8 @@ class _FeaturedCarouselMarqueeWidgetState
                               alignment: const AlignmentDirectional(-1, -1),
                               children: [
                                 Align(
-                                  alignment: const AlignmentDirectional(-1.2, -0.5),
+                                  alignment:
+                                      const AlignmentDirectional(-1.2, -0.5),
                                   child: ClipRect(
                                     child: ImageFiltered(
                                       imageFilter: ImageFilter.blur(
@@ -208,7 +212,8 @@ class _FeaturedCarouselMarqueeWidgetState
                                   ),
                                 ),
                                 Align(
-                                  alignment: const AlignmentDirectional(1.2, 0.8),
+                                  alignment:
+                                      const AlignmentDirectional(1.2, 0.8),
                                   child: ClipRect(
                                     child: ImageFiltered(
                                       imageFilter: ImageFilter.blur(
@@ -262,8 +267,9 @@ class _FeaturedCarouselMarqueeWidgetState
                                               CrossAxisAlignment.center,
                                           children: [
                                             Padding(
-                                              padding: const EdgeInsetsDirectional
-                                                  .fromSTEB(0, 0, 0, 16),
+                                              padding:
+                                                  const EdgeInsetsDirectional
+                                                      .fromSTEB(0, 0, 0, 16),
                                               child: Container(
                                                 child: Row(
                                                   mainAxisSize:
@@ -318,7 +324,9 @@ class _FeaturedCarouselMarqueeWidgetState
                                                       child:
                                                           UmkmCarouselCardWidget(
                                                         cat_bg:
-                                                            FlutterFlowTheme.of(context).primary,
+                                                            FlutterFlowTheme.of(
+                                                                    context)
+                                                                .primary,
                                                         category: 'MAKANAN',
                                                         img_desc:
                                                             'https://dimg.dreamflow.cloud/v1/image/spicy%20fried%20chicken%20geprek%20plate',
@@ -349,8 +357,8 @@ class _FeaturedCarouselMarqueeWidgetState
                         children: [
                           Container(
                             child: Padding(
-                              padding:
-                                  const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 0),
+                              padding: const EdgeInsetsDirectional.fromSTEB(
+                                  24, 0, 24, 0),
                               child: Container(
                                 child: wrapWithModel(
                                   model: _model.sectionHeader2Model2,

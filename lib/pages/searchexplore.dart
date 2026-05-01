@@ -119,7 +119,8 @@ class _SearchExploreWidgetState extends State<SearchExploreWidget> {
                         children: const [
                           Icon(Icons.search_off, size: 32),
                           SizedBox(height: 8),
-                          Text('Tidak ada UMKM yang cocok dengan filter saat ini.'),
+                          Text(
+                              'Tidak ada UMKM yang cocok dengan filter saat ini.'),
                         ],
                       ),
                     ),
@@ -161,13 +162,16 @@ class _SearchExploreWidgetState extends State<SearchExploreWidget> {
                                             umkm.name,
                                             maxLines: 1,
                                             overflow: TextOverflow.ellipsis,
-                                            style: Theme.of(context).textTheme.titleMedium,
+                                            style: Theme.of(context)
+                                                .textTheme
+                                                .titleMedium,
                                           ),
                                         ),
                                         IconButton(
                                           visualDensity: VisualDensity.compact,
                                           tooltip: 'Bookmark',
-                                          onPressed: () => provider.toggleBookmark(umkm.id),
+                                          onPressed: () =>
+                                              provider.toggleBookmark(umkm.id),
                                           icon: Icon(
                                             provider.isBookmarked(umkm.id)
                                                 ? Icons.bookmark
@@ -183,19 +187,24 @@ class _SearchExploreWidgetState extends State<SearchExploreWidget> {
                                       umkm.location,
                                       maxLines: 1,
                                       overflow: TextOverflow.ellipsis,
-                                      style: Theme.of(context).textTheme.bodySmall,
+                                      style:
+                                          Theme.of(context).textTheme.bodySmall,
                                     ),
                                     const SizedBox(height: 6),
                                     Row(
                                       children: [
-                                        const Icon(Icons.star, size: 16, color: Colors.amber),
+                                        const Icon(Icons.star,
+                                            size: 16, color: Colors.amber),
                                         const SizedBox(width: 4),
                                         Text(umkm.rating.toStringAsFixed(1)),
-                                        if (provider.selectedSort == 'Terdekat') ...[
+                                        if (provider.selectedSort ==
+                                            'Terdekat') ...[
                                           const SizedBox(width: 8),
                                           Text(
                                             '• ${provider.distanceToReference(umkm).toStringAsFixed(2)} km',
-                                            style: Theme.of(context).textTheme.bodySmall,
+                                            style: Theme.of(context)
+                                                .textTheme
+                                                .bodySmall,
                                           ),
                                         ],
                                       ],

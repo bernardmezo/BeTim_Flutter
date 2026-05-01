@@ -41,7 +41,8 @@ class AppProvider with ChangeNotifier {
       ];
 
   List<String> get categories {
-    final allCategories = _allUmkms.map((umkm) => umkm.category).toSet().toList();
+    final allCategories =
+        _allUmkms.map((umkm) => umkm.category).toSet().toList();
     allCategories.sort();
     return ['Semua', ...allCategories];
   }
@@ -90,7 +91,8 @@ class AppProvider with ChangeNotifier {
     notifyListeners();
   }
 
-  void setDistanceReference({required double latitude, required double longitude}) {
+  void setDistanceReference(
+      {required double latitude, required double longitude}) {
     _referenceLatitude = latitude;
     _referenceLongitude = longitude;
     if (_selectedSort == 'Terdekat') {
@@ -106,8 +108,10 @@ class AppProvider with ChangeNotifier {
       final searchable = [umkm.name, umkm.category, umkm.address, umkm.location]
           .join(' ')
           .toLowerCase();
-      final matchesQuery = normalizedQuery.isEmpty || searchable.contains(normalizedQuery);
-      final matchesCategory = _selectedCategory == 'Semua' || umkm.category == _selectedCategory;
+      final matchesQuery =
+          normalizedQuery.isEmpty || searchable.contains(normalizedQuery);
+      final matchesCategory =
+          _selectedCategory == 'Semua' || umkm.category == _selectedCategory;
       return matchesQuery && matchesCategory;
     }).toList();
 
@@ -145,7 +149,8 @@ class AppProvider with ChangeNotifier {
         return;
       default:
         _filteredUmkms.sort((a, b) {
-          final featuredCompare = (b.isFeatured ? 1 : 0).compareTo(a.isFeatured ? 1 : 0);
+          final featuredCompare =
+              (b.isFeatured ? 1 : 0).compareTo(a.isFeatured ? 1 : 0);
           if (featuredCompare != 0) {
             return featuredCompare;
           }

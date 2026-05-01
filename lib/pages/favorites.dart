@@ -70,7 +70,8 @@ class FavoritesWidget extends StatelessWidget {
                                       width: double.infinity,
                                       height: 180,
                                       fit: BoxFit.cover,
-                                      placeholderIcon: Icons.storefront_outlined,
+                                      placeholderIcon:
+                                          Icons.storefront_outlined,
                                     ),
                                   ),
                                   const SizedBox(height: 12),
@@ -80,11 +81,14 @@ class FavoritesWidget extends StatelessWidget {
                                         child: Text(
                                           umkm.name,
                                           textAlign: TextAlign.center,
-                                          style: Theme.of(context).textTheme.titleLarge,
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .titleLarge,
                                         ),
                                       ),
                                       IconButton(
-                                        onPressed: () => provider.toggleBookmark(umkm.id),
+                                        onPressed: () =>
+                                            provider.toggleBookmark(umkm.id),
                                         icon: const Icon(Icons.bookmark),
                                       ),
                                     ],
@@ -102,7 +106,9 @@ class FavoritesWidget extends StatelessWidget {
                                       child: Text(
                                         'Harga: ${umkm.priceRange}',
                                         textAlign: TextAlign.center,
-                                        style: Theme.of(context).textTheme.bodyMedium,
+                                        style: Theme.of(context)
+                                            .textTheme
+                                            .bodyMedium,
                                       ),
                                     ),
                                   ],
@@ -112,9 +118,14 @@ class FavoritesWidget extends StatelessWidget {
                                     runSpacing: 8,
                                     alignment: WrapAlignment.center,
                                     children: [
-                                      Chip(label: Text('${umkm.rating.toStringAsFixed(1)} ★')),
-                                      if (umkm.isFeatured) const Chip(label: Text('Featured')),
-                                      ...umkm.tags.take(3).map((tag) => Chip(label: Text(tag))),
+                                      Chip(
+                                          label: Text(
+                                              '${umkm.rating.toStringAsFixed(1)} ★')),
+                                      if (umkm.isFeatured)
+                                        const Chip(label: Text('Featured')),
+                                      ...umkm.tags
+                                          .take(3)
+                                          .map((tag) => Chip(label: Text(tag))),
                                     ],
                                   ),
                                 ],

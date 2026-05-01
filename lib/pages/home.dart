@@ -96,7 +96,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                     'edgeFade': 0.54,
                     'edgeFadeMode': 0
                   }, colors: {
-                    'color0': FlutterFlowTheme.of(context).primary.withValues(alpha: 0.2),
+                    'color0': FlutterFlowTheme.of(context)
+                        .primary
+                        .withValues(alpha: 0.2),
                     'color1': FlutterFlowTheme.of(context).secondaryBackground,
                     'color2': Color(0x1AFACC15),
                     'color3': FlutterFlowTheme.of(context).primaryBackground,
@@ -184,7 +186,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                             .titleLarge
                                                             .fontStyle,
                                                   ),
-                                                  color: FlutterFlowTheme.of(context).primaryText,
+                                                  color: FlutterFlowTheme.of(
+                                                          context)
+                                                      .primaryText,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w800,
                                                   fontStyle:
@@ -218,8 +222,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                             ),
                           ),
                           Padding(
-                            padding:
-                                const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 0),
+                            padding: const EdgeInsetsDirectional.fromSTEB(
+                                24, 0, 24, 0),
                             child: Column(
                               mainAxisSize: MainAxisSize.min,
                               mainAxisAlignment: MainAxisAlignment.start,
@@ -244,8 +248,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                                         ),
                                       ),
                                       child: Padding(
-                                        padding: const EdgeInsetsDirectional.fromSTEB(
-                                            16, 4, 16, 4),
+                                        padding: const EdgeInsetsDirectional
+                                            .fromSTEB(16, 4, 16, 4),
                                         child: Container(
                                           child: Row(
                                             mainAxisSize: MainAxisSize.max,
@@ -659,8 +663,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                             ),
                           ),
                           Padding(
-                            padding:
-                                const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 0),
+                            padding: const EdgeInsetsDirectional.fromSTEB(
+                                24, 0, 24, 0),
                             child: Container(
                               child: SizedBox(
                                 height: 300,
@@ -689,16 +693,19 @@ class _HomeWidgetState extends State<HomeWidget> {
                                       ),
                                     ),
                                     Align(
-                                      alignment: const AlignmentDirectional(1, -1),
+                                      alignment:
+                                          const AlignmentDirectional(1, -1),
                                       child: Container(
-                                        alignment: const AlignmentDirectional(1, -1),
+                                        alignment:
+                                            const AlignmentDirectional(1, -1),
                                         child: Container(
                                           child: wrapWithModel(
                                             model: _model
                                                 .floatingBusinessCardModel1,
                                             updateCallback: () =>
                                                 safeSetState(() {}),
-                                            child: const FloatingBusinessCardWidget(
+                                            child:
+                                                const FloatingBusinessCardWidget(
                                               category: 'Minuman • Coffee Shop',
                                               name: 'Kopi Joko Mantap',
                                               rating: '4.8',
@@ -709,10 +716,11 @@ class _HomeWidgetState extends State<HomeWidget> {
                                       ),
                                     ),
                                     Align(
-                                      alignment: const AlignmentDirectional(-1, 1),
+                                      alignment:
+                                          const AlignmentDirectional(-1, 1),
                                       child: Padding(
-                                        padding: const EdgeInsetsDirectional.fromSTEB(
-                                            0, 0, 0, 20),
+                                        padding: const EdgeInsetsDirectional
+                                            .fromSTEB(0, 0, 0, 20),
                                         child: Container(
                                           alignment:
                                               const AlignmentDirectional(-1, 1),
@@ -722,7 +730,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                   .floatingBusinessCardModel2,
                                               updateCallback: () =>
                                                   safeSetState(() {}),
-                                              child: const FloatingBusinessCardWidget(
+                                              child:
+                                                  const FloatingBusinessCardWidget(
                                                 category: 'Makanan • Bakso',
                                                 name: 'Bakso Pak Budi',
                                                 rating: '4.9',
@@ -784,8 +793,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                                 crossAxisAlignment: CrossAxisAlignment.stretch,
                                 children: [
                                   Padding(
-                                    padding: const EdgeInsetsDirectional.fromSTEB(
-                                        24, 0, 24, 0),
+                                    padding:
+                                        const EdgeInsetsDirectional.fromSTEB(
+                                            24, 0, 24, 0),
                                     child: Container(
                                       child: Column(
                                         mainAxisSize: MainAxisSize.min,
@@ -844,10 +854,12 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                           .stretch,
                                                   children: [
                                                     CachedNetworkImage(
-                                                      fadeInDuration: const Duration(
-                                                          milliseconds: 0),
-                                                      fadeOutDuration: const Duration(
-                                                          milliseconds: 0),
+                                                      fadeInDuration:
+                                                          const Duration(
+                                                              milliseconds: 0),
+                                                      fadeOutDuration:
+                                                          const Duration(
+                                                              milliseconds: 0),
                                                       imageUrl:
                                                           'https://dimg.dreamflow.cloud/v1/image/delicious%20indonesian%20meatball%20soup%20bakso',
                                                       height: 160,
@@ -857,7 +869,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                     ),
                                                     Padding(
                                                       padding:
-                                                          const EdgeInsets.all(16),
+                                                          const EdgeInsets.all(
+                                                              16),
                                                       child: Column(
                                                         mainAxisSize:
                                                             MainAxisSize.min,
@@ -893,8 +906,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                                       .rectangle,
                                                                 ),
                                                                 child: Padding(
-                                                                  padding: const EdgeInsetsDirectional
-                                                                      .fromSTEB(
+                                                                  padding:
+                                                                      const EdgeInsetsDirectional
+                                                                          .fromSTEB(
                                                                           8,
                                                                           4,
                                                                           8,
@@ -1060,8 +1074,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                                     TextOverflow
                                                                         .ellipsis,
                                                               ),
-                                                            ].divide(const SizedBox(
-                                                                width: 4)),
+                                                            ].divide(
+                                                                const SizedBox(
+                                                                    width: 4)),
                                                           ),
                                                         ].divide(const SizedBox(
                                                             height: 8)),
@@ -1122,10 +1137,12 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                           .stretch,
                                                   children: [
                                                     CachedNetworkImage(
-                                                      fadeInDuration: const Duration(
-                                                          milliseconds: 0),
-                                                      fadeOutDuration: const Duration(
-                                                          milliseconds: 0),
+                                                      fadeInDuration:
+                                                          const Duration(
+                                                              milliseconds: 0),
+                                                      fadeOutDuration:
+                                                          const Duration(
+                                                              milliseconds: 0),
                                                       imageUrl:
                                                           'https://dimg.dreamflow.cloud/v1/image/aesthetic%20coffee%20shop%20interior',
                                                       height: 160,
@@ -1135,7 +1152,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                     ),
                                                     Padding(
                                                       padding:
-                                                          const EdgeInsets.all(16),
+                                                          const EdgeInsets.all(
+                                                              16),
                                                       child: Column(
                                                         mainAxisSize:
                                                             MainAxisSize.min,
@@ -1171,8 +1189,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                                       .rectangle,
                                                                 ),
                                                                 child: Padding(
-                                                                  padding: const EdgeInsetsDirectional
-                                                                      .fromSTEB(
+                                                                  padding:
+                                                                      const EdgeInsetsDirectional
+                                                                          .fromSTEB(
                                                                           8,
                                                                           4,
                                                                           8,
@@ -1338,8 +1357,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                                     TextOverflow
                                                                         .ellipsis,
                                                               ),
-                                                            ].divide(const SizedBox(
-                                                                width: 4)),
+                                                            ].divide(
+                                                                const SizedBox(
+                                                                    width: 4)),
                                                           ),
                                                         ].divide(const SizedBox(
                                                             height: 8)),
@@ -1403,7 +1423,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                 shape: BoxShape.rectangle,
                                               ),
                                               child: Padding(
-                                                padding: const EdgeInsets.all(16),
+                                                padding:
+                                                    const EdgeInsets.all(16),
                                                 child: Container(
                                                   child: Icon(
                                                     Icons.store_rounded,
@@ -1526,8 +1547,8 @@ class _HomeWidgetState extends State<HomeWidget> {
                             ),
                           ),
                           Padding(
-                            padding:
-                                const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 0),
+                            padding: const EdgeInsetsDirectional.fromSTEB(
+                                24, 0, 24, 0),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.start,

@@ -138,9 +138,8 @@ class _BusinessCardWidgetState extends State<BusinessCardWidget> {
                                           shape: BoxShape.rectangle,
                                         ),
                                         child: Padding(
-                                          padding:
-                                              const EdgeInsetsDirectional.fromSTEB(
-                                                  8, 4, 8, 4),
+                                          padding: const EdgeInsetsDirectional
+                                              .fromSTEB(8, 4, 8, 4),
                                           child: Container(
                                             child: Row(
                                               mainAxisSize: MainAxisSize.min,
@@ -188,7 +187,8 @@ class _BusinessCardWidgetState extends State<BusinessCardWidget> {
                                                         lineHeight: 1.1,
                                                       ),
                                                 ),
-                                              ].divide(const SizedBox(width: 4)),
+                                              ].divide(
+                                                  const SizedBox(width: 4)),
                                             ),
                                           ),
                                         ),
@@ -210,8 +210,9 @@ class _BusinessCardWidgetState extends State<BusinessCardWidget> {
                                     shape: BoxShape.rectangle,
                                   ),
                                   child: Padding(
-                                    padding: const EdgeInsetsDirectional.fromSTEB(
-                                        8, 4, 8, 4),
+                                    padding:
+                                        const EdgeInsetsDirectional.fromSTEB(
+                                            8, 4, 8, 4),
                                     child: Container(
                                       child: Row(
                                         mainAxisSize: MainAxisSize.min,
@@ -284,8 +285,9 @@ class _BusinessCardWidgetState extends State<BusinessCardWidget> {
                                     shape: BoxShape.rectangle,
                                   ),
                                   child: Padding(
-                                    padding: const EdgeInsetsDirectional.fromSTEB(
-                                        8, 4, 8, 4),
+                                    padding:
+                                        const EdgeInsetsDirectional.fromSTEB(
+                                            8, 4, 8, 4),
                                     child: Container(
                                       child: Text(
                                         valueOrDefault<String>(
@@ -433,7 +435,8 @@ class _BusinessCardWidgetState extends State<BusinessCardWidget> {
                             ].divide(const SizedBox(width: 4)),
                           ),
                           Padding(
-                            padding: const EdgeInsetsDirectional.fromSTEB(0, 4, 0, 0),
+                            padding: const EdgeInsetsDirectional.fromSTEB(
+                                0, 4, 0, 0),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.start,
